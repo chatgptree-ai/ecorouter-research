@@ -36,6 +36,6 @@ See [EcoRouter](https://ecorouter.io) and its [methodology](https://ecorouter.io
 
 ## Intellectual property
 
-A U.S. provisional patent application concerning multilingual semantic knowledge sequestration and selective inference suppression was submitted **December 17, 2026** (application **64/222,602**). Filing does not constitute a grant or an endorsement by the USPTO. [Read the IP notice](INTELLECTUAL_PROPERTY.md).
+A U.S. provisional patent application concerning multilingual semantic knowledge sequestration and selective inference suppression was submitted **December 17, 2026**. Filing does not constitute a grant or an endorsement by the USPTO. [Read the IP notice](INTELLECTUAL_PROPERTY.md).
 
 **No software source code or general-purpose open-source license is granted by this repository.** Contributions are not accepted until a contribution policy and IP review process are established.
