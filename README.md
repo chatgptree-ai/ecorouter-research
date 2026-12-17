@@ -6,6 +6,12 @@ EcoRouter is an AI intelligence platform developed by ChatGPTree, Inc. This publ
 
 **Research thesis:** An answer generated for one query may be useful to later semantically equivalent queries—including in other languages—but retrieval similarity alone is not sufficient to authorize reuse. Safe reuse requires contextual compatibility, freshness, access controls, translation integrity, and risk-sensitive validation.
 
+## A many-to-many knowledge network
+
+![Conceptual many-to-many knowledge network with twelve languages surrounding shared meaning](architecture/many-to-many-knowledge-network.svg)
+
+Knowledge may originate in any supported language and be retrieved across linguistic boundaries. Shared semantic meaning identifies candidates; version-bound validation, contextual compatibility, access and risk checks determine whether reuse is authorized. Dashed nodes denote planned expansions in the original research illustration, not current deployment status. Connections are conceptual and do not establish validated pairwise reuse or measured performance.
+
 ## Research areas
 
 - **Knowledge sequestration:** Preserve, index, and maintain informational answers as versioned knowledge objects.
