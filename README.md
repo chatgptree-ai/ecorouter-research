@@ -6,6 +6,24 @@ EcoRouter is an AI intelligence platform developed by ChatGPTree, Inc. This publ
 
 **Research thesis:** An answer generated for one query may be useful to later semantically equivalent queries—including in other languages—but retrieval similarity alone is not sufficient to authorize reuse. Safe reuse requires contextual compatibility, freshness, access controls, translation integrity, and risk-sensitive validation.
 
+## About the EcoRouter platform
+
+[EcoRouter](https://ecorouter.io) is a multi-model AI platform built by ChatGPTree, Inc. Its guiding principle is **use less AI, get the answer you need**. Rather than treating every question as a request for fresh generation, EcoRouter combines knowledge discovery and adaptive model routing to select an appropriate response path.
+
+The platform brings together conversational AI, access to multiple model providers, saved answers, optional Public Knowledge publication, and response-path transparency. Its research program investigates how these capabilities can reduce redundant computation while preserving answer quality. Multilingual reuse authorization and automated validation remain areas of ongoing research; not every research capability is enabled in production.
+
+### The EcoRouter Loop
+
+![The EcoRouter Loop: ask, check knowledge, reuse or route, answer, optionally publish, discover and reuse](architecture/ecorouter-loop.svg)
+
+A question today can help answer many tomorrow. Users ask a question; the platform checks for eligible existing knowledge and either reuses an appropriate answer or routes the request to a capable model. Users receive an answer with information about the response path and may choose to publish eligible content. Published knowledge can become discoverable for subsequent requests, subject to applicable access, freshness, safety and validation requirements. Publication is optional; private content is not automatically made public.
+
+### Explore the platform
+
+- [EcoRouter](https://ecorouter.io) — conversational AI and knowledge discovery.
+- [Methodology](https://ecorouter.io/methodology) — scientific principles and limitations.
+- [AI Footprint Calculator](https://ecorouter.io/footprint) — preliminary estimates, pending independent scientific review; not measured environmental savings.
+
 ## A many-to-many knowledge network
 
 ![Conceptual many-to-many knowledge network with twelve languages surrounding shared meaning](architecture/many-to-many-knowledge-network.svg)
