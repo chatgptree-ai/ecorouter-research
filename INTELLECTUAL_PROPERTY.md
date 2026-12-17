@@ -1,6 +1,6 @@
 # Intellectual property and patent status
 
-On December 17, 2026, a U.S. provisional patent application titled **“System and Method for Multilingual Semantic Knowledge Sequestration and Selective Inference Suppression”** was submitted, application **64/222,602**.
+On December 17, 2026, a U.S. provisional patent application titled **“System and Method for Multilingual Semantic Knowledge Sequestration and Selective Inference Suppression”** was submitted.
 
 The application is **patent pending**. It has not been examined or granted, and patentability, claim scope, and any future priority entitlement are not established by filing. The U.S. provisional application does not itself mature into an issued patent; further timely filings are needed.
 
