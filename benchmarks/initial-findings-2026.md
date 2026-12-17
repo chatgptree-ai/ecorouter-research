@@ -2,7 +2,7 @@
 
 **Status: exploratory pilot; not independently replicated or production-certified.**
 
-These internally reported early findings motivated subsequent research. They were obtained under a small experimental budget and should not be generalized to all languages, subjects, or deployments.
+These internally reported early findings motivated subsequent research. They should not be generalized to all languages, subjects, or deployments.
 
 | Measure | Initial observation | Interpretation |
 | --- | ---: | --- |
