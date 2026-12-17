@@ -19,6 +19,12 @@ flowchart TD
   J[Version changes and source corrections] --> K
 ```
 
+## A many-to-many knowledge network
+
+![Conceptual many-to-many knowledge network with twelve languages surrounding shared meaning](many-to-many-knowledge-network.svg)
+
+Knowledge may originate in any supported language and be retrieved across linguistic boundaries. Shared semantic meaning identifies candidates; version-bound validation, contextual compatibility, access and risk checks determine whether reuse is authorized. Dashed nodes denote planned expansions in the original research illustration, not current deployment status. Connections are conceptual and do not establish validated pairwise reuse or measured performance.
+
 ## Architectural research themes
 
 1. Retrieval and authorization as distinct decisions.
